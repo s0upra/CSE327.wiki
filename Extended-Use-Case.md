@@ -1,5 +1,5 @@
 # Title : Sign up and login 
- 	## Actor : Admin, Manager, Employee 
+Actor : Admin, Manager, Employee 
 ### Senario:
 1. Actors can sign up for their account if they don't have it.  They need to enter their name, job_id , email, contact, create password , confirm password. If they already have an account then they can directly join by login  throw their job_id and password.  
 2. Users can see the signup and login button in the same page.
