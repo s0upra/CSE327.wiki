@@ -21,7 +21,7 @@
 
 ## Actor : Employee, Manager, Admin
 
-###Scenario:
+### Scenario:
 
 1.Employee has a unique portal, which is designed for the employee to get the information of the assigned tasks.
 
@@ -33,7 +33,7 @@
 
 5.So the admin (actor) has the supreme power in the evaluation system of the project.
 
-###Precondition:
+### Precondition:
 1.The system must be active.
 
 2.Actors must have internet access.
@@ -46,7 +46,7 @@
 
 6.The admin can directly evaluate the employees  and also can evaluate the managers performance.
 
-###Postcondition:
+### Postcondition:
 1.The actors get a window with the assigned tasks.
 
 2.They can log in and use the system and complete their tasks.
@@ -55,7 +55,7 @@
 
 4.Evaluation is important for the payment system and also the increment system, that’s why the evaluation is the most critically designed.
 
-###Exception:
+### Exception:
 1.If the login information of the actor is wrong they can not get the access to the employee portal.
 
 2.If the login system is okay with no exception, then the employee portal will appear otherwise the actor need to double check on the log in system.
