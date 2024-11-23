@@ -82,4 +82,49 @@
 2. If the login system is okay with no exception, then the employee portal will appear otherwise the actor need to double check on the log in system.
 3. Too many server requests are not controllable for the server.
 
+# Title : Payment
+
+## Actor : Admin, Manager, Employee
+
+### Scenario:
+1. Admin, Manager and Employee will get their salaries from their company. Admin have power to give increment. Official bills also sent to admin, manager and employee’s account.
+2. Users can see their salary and other bills which is sent from his/her company
+
+### Precondition:
+1. User must have an official bank account.
+2. Official bills must be submitted to their company with proper documents.
+3. Employee, admin and manager need to do office regularly and complete their task properly to get salary.
+4. Staffs need to submit few blank check of their account. If they do any work which is harmful for company then company take action with that check.
+
+### Postcondition:
+* If all categories of staff completed their task properly then they will get salaries and bills through their account.
+
+### Exception:
+1. If staff’s not work properly s/he don't get proper salary .
+2. Official bills won’t provide if staffs won’t provide proper documents.
+3. Staffs need to inform office before three months of leaving his job otherwise company can deduct three months of salary from his pension fund.
+
+
+# Title : Add Members
+
+## Actor : Admin, Manager
+
+### Scenario:
+* Admin can add both employee and manager but manager can only add employee in this website.
+
+### Precondition:
+1. System must be active.
+2. Actors and employee must need to have an id so that admin can add member.
+3. Actor can categorise staff through employee evaluation and add them.
+
+### Postcondition:
+1. Add members are shown.
+2. Add members are categorise according to their expertise.
+
+### Exception:
+1. If staff id is wrong then actor can’t add .
+2. If a staff left his/her job then his/her id will be closed.
+
+
+
 
