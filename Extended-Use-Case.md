@@ -17,5 +17,54 @@
 3. If the system is down, actors can’t register or log in. They need to wait for some time.
 4. Too many server requests are not controllable for the server.
 
+# Title : Employee Evaluation
 
+## Actor : Employee, Manager, Admin
+
+###Scenario:
+
+1.Employee has a unique portal, which is designed for the employee to get the information of the assigned tasks.
+
+2.The actor has a task management window where the actor can keep the record of the assigned tasks. The assigned tasks will be provided by the manager which is one of the actors of the project.
+
+3.The evaluation process is based on the performance of the employees.
+
+4.Employee can not evaluate. The manager or the admin can evaluate the performance of the employees, and more over the manager.
+
+5.So the admin (actor) has the supreme power in the evaluation system of the project.
+
+###Precondition:
+1.The system must be active.
+
+2.Actors must have internet access.
+
+3.Employee can only check on the assigned tasks which were given by the manager.
+
+4.Manager must need to assign tasks to the employees, so that the employees can see the updates and the assigned tasks.
+
+5.Manager can evaluate the employees on the basis of their performance.
+
+6.The admin can directly evaluate the employees  and also can evaluate the managers performance.
+
+###Postcondition:
+1.The actors get a window with the assigned tasks.
+
+2.They can log in and use the system and complete their tasks.
+
+3.Evaluation is not done by the actor(Employee). Either it is done by the Manager or it can be done by the Admin.
+
+4.Evaluation is important for the payment system and also the increment system, that’s why the evaluation is the most critically designed.
+
+###Exception:
+1.If the login information of the actor is wrong they can not get the access to the employee portal.
+
+2.If the login system is okay with no exception, then the employee portal will appear otherwise the actor need to double check on the log in system.
+
+3.The portal should contain assigned tasks, but only if the manager assigned any tasks to the actor. If no tasks are assigned then the assigned tasks portal won’t show anything.
+
+4.The Admin should assigned the tasks to the manager, and the manager should distribute those tasks to the employees, after completing those tasks the evaluation part begins. So, if the tasks are not assigned the evaluation part won’t work.
+
+5.The actors should have logged in to their own portal or own part of the website, to run the process properly.
+
+6.Too many server requests are not controllable for the server. 
 
