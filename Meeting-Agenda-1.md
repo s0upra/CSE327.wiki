@@ -11,3 +11,4 @@
 Selecting a project that we want to create.
 
 # General Items :
+* We were discussing   to use html, css and Django for our project.
