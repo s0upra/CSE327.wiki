@@ -1,10 +1,10 @@
 # Date/Location : 22-Sep-24 , Discord
 
-### # Attendants : Sakib Jawad (SJ), Souvik Pramanik (SP), S.M. Riaz Rahman Antu (RRA)
+**Attendants :** Sakib Jawad (SJ), Souvik Pramanik (SP), S.M. Riaz Rahman Antu (RRA)
 
-### # Start Time : 11.19 PM
+**Start Time : **11.19 PM
 
-### # End Time : 11.53 PM
+**End Time :** 11.53 PM
 
 ## Decision :
 
