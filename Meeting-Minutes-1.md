@@ -2,7 +2,7 @@
 
 **Attendants :** Sakib Jawad (SJ), Souvik Pramanik (SP), S.M. Riaz Rahman Antu (RRA)
 
-**Start Time : **11.19 PM
+**Start Time :** 11.19 PM
 
 **End Time :** 11.53 PM
 
