@@ -15,3 +15,9 @@ Select the topic of our project.
 ## Actions:
 * Viewing some information to complete our project criteria.
 * Viewing some dataset from Kaggle.
+
+| Actions |  Attendants  |  Deadline  |
+
+| :------- | :------------:  |  ----------: |
+
+| Selecting Project | RRA, SJ, SP | 27-September |
