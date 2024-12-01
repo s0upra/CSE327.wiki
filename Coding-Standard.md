@@ -202,3 +202,235 @@ header("Location: index.php");
 - Regularly review and update security practices
 - Stay informed about PHP best practices
 - Conduct code reviews
+# HTML Coding Guidelines
+
+## Table of Contents
+1. [Document Structure](#document-structure)
+2. [Semantic HTML](#semantic-html)
+3. [Attributes and Naming](#attributes-and-naming)
+4. [Forms](#forms)
+5. [PHP Integration](#php-integration)
+6. [Accessibility](#accessibility)
+7. [Performance and Best Practices](#performance-and-best-practices)
+8. [File Organization](#file-organization)
+
+## Document Structure
+
+### Basic HTML5 Template
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+    <link rel="stylesheet" href="path/to/stylesheet.css">
+</head>
+<body>
+    <!-- Page content -->
+    <script src="path/to/script.js"></script>
+</body>
+</html>
+```
+
+### Key Requirements
+- Always use HTML5 doctype
+- Specify language attribute
+- Include viewport meta tag for responsiveness
+- Use UTF-8 character encoding
+
+## Semantic HTML
+
+### Structure Elements
+- Use semantic tags for better structure:
+  - `<header>`
+  - `<nav>`
+  - `<main>`
+  - `<section>`
+  - `<article>`
+  - `<footer>`
+
+### Example of Semantic Structure
+```html
+<body>
+    <header>
+        <nav>
+            <!-- Navigation content -->
+        </nav>
+    </header>
+    
+    <main>
+        <section id="hero">
+            <!-- Hero section content -->
+        </section>
+        
+        <section id="features">
+            <!-- Features content -->
+        </section>
+    </main>
+    
+    <footer>
+        <!-- Footer content -->
+    </footer>
+</body>
+```
+
+## Attributes and Naming
+
+### Class and ID Naming
+- Use lowercase
+- Use descriptive names
+- Use kebab-case for classes
+- Use meaningful, semantic names
+
+```html
+<div class="feature-box">
+    <section id="about-section">
+        <!-- Content -->
+    </section>
+</div>
+```
+
+### Attribute Best Practices
+- Always quote attribute values
+- Use boolean attributes without value
+- Keep attributes lowercase
+
+```html
+<input type="text" required disabled>
+<button class="submit-btn" aria-label="Submit Form">
+```
+
+## Forms
+
+### Form Structure
+- Always include `method` and `action`
+- Use `label` elements
+- Add `required` attributes
+- Include meaningful `name` attributes
+
+```html
+<form action="/php/process.php" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+    
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    
+    <button type="submit">Submit</button>
+</form>
+```
+
+## PHP Integration
+
+### Embedding PHP
+- Use PHP for dynamic content generation
+- Separate logic from presentation
+- Use include files for repeated sections
+
+```php
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <?php
+        $pageTitle = "Page Title";
+        $cssFileName = "path/to/style.css";
+        include "head.php";
+    ?>
+</head>
+<body>
+    <?php include "header.php"; ?>
+    
+    <main>
+        <?php 
+            // Dynamic content generation
+            foreach ($items as $item) {
+                echo "<div class='item'>{$item['name']}</div>";
+            }
+        ?>
+    </main>
+</body>
+</html>
+```
+
+## Accessibility
+
+### Accessibility Guidelines
+- Use meaningful `alt` text for images
+- Provide `aria-label` for interactive elements
+- Ensure keyboard navigation
+- Use appropriate heading hierarchy
+
+```html
+<img src="logo.png" alt="Company Logo" aria-label="Home">
+<button aria-label="Close menu">×</button>
+```
+
+## Performance and Best Practices
+
+### CSS and JavaScript
+- Place CSS in `<head>`
+- Place scripts at end of `<body>`
+- Use async/defer for non-critical scripts
+
+```html
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Content -->
+    <script src="script.js" defer></script>
+</body>
+```
+
+### External Resources
+- Minimize external libraries
+- Use CDN with integrity checks
+- Optimize font and icon loading
+
+```html
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+```
+
+## File Organization
+
+### Folder Structure
+```
+project/
+│
+├── index.php
+├── css/
+│   ├── index.css
+│   └── admin.css
+│
+├── js/
+│   ├── index.js
+│   └── adminDashboard.js
+│
+├── images/
+│   ├── logo.png
+│   └── background.png
+│
+└── php/
+    ├── config.php
+    └── process.php
+```
+
+### Naming Conventions
+- Use lowercase
+- Use descriptive names
+- Separate concerns into different files
+
+## Additional Recommendations
+
+- Validate HTML using W3C validator
+- Test responsiveness across devices
+- Use browser developer tools for debugging
+- Keep code clean and well-commented
+- Follow consistent indentation
+
+## Continuous Improvement
+- Stay updated with HTML5 standards
+- Learn and implement web accessibility
+- Optimize for performance
+- Conduct regular code reviews
