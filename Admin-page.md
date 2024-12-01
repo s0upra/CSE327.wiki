@@ -7,11 +7,11 @@ This section covers the core functionalities available to the admin in the Compa
 ---
 
 ## **Table of Contents**
-1. [[Admin Sidebar](https://chatgpt.com/c/674ca9f3-c414-800b-8919-37f0e63fae7d#admin-sidebar)](#admin-sidebar)
-2. [[Admin Topbar](https://chatgpt.com/c/674ca9f3-c414-800b-8919-37f0e63fae7d#admin-topbar)](#admin-topbar)
-3. [[Add Employee](https://chatgpt.com/c/674ca9f3-c414-800b-8919-37f0e63fae7d#add-employee)](#add-employee)
-4. [[Admin Dashboard](https://chatgpt.com/c/674ca9f3-c414-800b-8919-37f0e63fae7d#admin-dashboard)](#admin-dashboard)
-5. [[Employee Payment Management](https://chatgpt.com/c/674ca9f3-c414-800b-8919-37f0e63fae7d#employee-payment-management)](#employee-payment-management)
+1. [[Admin Sidebar]](#admin-sidebar)
+2. [[Admin Topbar]](#admin-topbar)
+3. [[Add Employee]](#add-employee)
+4. [[Admin Dashboard]](#admin-dashboard)
+5. [[Employee Payment Management]](#employee-payment-management)
 
 ---
 
