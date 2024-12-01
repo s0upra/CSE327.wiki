@@ -1,3 +1,5 @@
+
+***
 # Date/Location : 22-Sep-24 , Discord
 
 **Attendants :** Sakib Jawad (SJ), Souvik Pramanik (SP), S.M. Riaz Rahman Antu (RRA)
@@ -11,7 +13,5 @@
 Select the topic of our project.
 
 ## Actions:
-
-Viewing some information to complete our project criteria.
-
-Viewing some dataset from Kaggle.
+* Viewing some information to complete our project criteria.
+* Viewing some dataset from Kaggle.
