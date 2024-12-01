@@ -1,5 +1,3 @@
-Here’s an expanded version of the documentation with additional descriptions for each section. This will help users understand the purpose of each part of your website and how it works.
-
 ---
 
 # Efficiency Edge Website Documentation
