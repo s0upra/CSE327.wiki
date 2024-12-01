@@ -1,5 +1,3 @@
-### GitHub Wiki Page Content for Admin Pages
-
 ---
 
 #### 1. **Admin Dashboard**
