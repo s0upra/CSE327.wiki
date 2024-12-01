@@ -16,3 +16,9 @@ Update github_wiki also.
 
 Check all the parts in trello and github_wiki to see if it’s completed or not.
 
+| Actions | Allocated Team Members | Deadlines |
+|------------------|-----------------|-----------------|
+| Update Trello | RRA, SJ, SP | 9-Nov-2024 |
+| Update GitHub Wiki | RRA, SJ, SP | 20-Nov-2024 |
+
+
