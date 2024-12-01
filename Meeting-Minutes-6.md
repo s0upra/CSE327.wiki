@@ -13,3 +13,7 @@
 **Actions:**
 * Check all the parts Overleaf and code which is uploaded in GitHub.
 
+| Actions | Allocated Team Members | Deadlines |
+|------------------|-----------------|-----------------|
+| Update OverLeaf | SJ, SP | 28-Nov-2024 |
+| Update GitHub | RRA, SJ | 20-Nov-2024 |
