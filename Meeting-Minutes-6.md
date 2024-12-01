@@ -17,3 +17,4 @@
 |------------------|-----------------|-----------------|
 | Update OverLeaf | SJ, SP | 28-Nov-2024 |
 | Update GitHub | RRA, SJ | 27-Nov-2024 |
+| GitHub Wiki(Extended Use Case) | RRA, SP | 28-Nov-2024 |
