@@ -19,4 +19,3 @@ Select the topic of our project.
 | Action | Allocated Team Members | DeadLine |
 |------------------|-----------------|-----------------|
 | Selecting Project | RRA, SJ, SP | 27-Sep-2024 |
-| Selecting Project | RRA, SJ, SP | 27-Sep-2024 |
