@@ -434,3 +434,456 @@ project/
 - Learn and implement web accessibility
 - Optimize for performance
 - Conduct regular code reviews
+# SQL Coding Guidelines
+
+## 1. Naming Conventions
+
+### 1.1 Database and Table Names
+- Use uppercase for database and table names
+- Use descriptive, singular names
+- Use snake_case for multi-word names
+- Avoid abbreviations where possible
+
+**Good Examples:**
+- `EMPLOYEE_TASK_MANAGEMENT`
+- `ADMIN_MANAGER`
+- `TASK_STATUS`
+
+**Bad Examples:**
+- `employeetaskmanagement`
+- `adminmgr`
+- `taskstat`
+
+### 1.2 Column Names
+- Use lowercase for column names
+- Use descriptive names
+- Use snake_case for multi-word names
+- Include the table name or a prefix for clarity
+
+**Good Examples:**
+- `admin_name`
+- `emp_email`
+- `task_priority`
+
+**Bad Examples:**
+- `name`
+- `email`
+- `priority`
+
+## 2. Table Design
+
+### 2.1 Primary Keys
+- Always use an auto-incrementing integer primary key
+- Name the primary key `{table_name}_id`
+- Mark as `NOT NULL`
+
+**Example:**
+```sql
+CREATE TABLE EMPLOYEE (
+    emp_id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    ...
+);
+```
+
+### 2.2 Foreign Keys
+- Always reference a primary key in another table
+- Use `ON DELETE` strategies thoughtfully
+  - `SET NULL` for optional relationships
+  - `CASCADE` for dependent relationships
+- Include indexes for foreign key columns
+
+**Example:**
+```sql
+FOREIGN KEY (dept_id) REFERENCES DEPARTMENT(dept_id) ON DELETE SET NULL
+```
+
+## 3. Data Types
+
+### 3.1 String Columns
+- Use appropriate length limits
+- Use `VARCHAR` for variable-length strings
+- Choose the smallest type that fits your data
+- Always specify `NOT NULL` where appropriate
+
+**Examples:**
+- Short names: `VARCHAR(30)`
+- Emails: `VARCHAR(50)`
+- Descriptions: `VARCHAR(255)`
+
+### 3.2 Timestamp Columns
+- Use `TIMESTAMP` for date and time tracking
+- Utilize default and auto-update features
+- Consider timezone implications
+
+**Example:**
+```sql
+startDate TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+```
+
+## 4. Security Practices
+
+### 4.1 Passwords
+- Always hash passwords
+- Use strong hashing algorithms (e.g., bcrypt)
+- Use `VARCHAR(255)` to accommodate hash lengths
+- Never store plain-text passwords
+
+**Example:**
+```sql
+admin_pass VARCHAR(255) NOT NULL
+```
+
+### 4.2 Unique Constraints
+- Use `UNIQUE` for columns that should not have duplicates
+- Apply to emails, usernames, etc.
+
+**Example:**
+```sql
+admin_email VARCHAR(30) UNIQUE NOT NULL
+```
+
+## 5. Normalization
+
+### 5.1 Relationship Design
+- Separate concerns into different tables
+- Create junction tables for many-to-many relationships
+- Avoid redundant data storage
+
+### 5.2 Default Values
+- Use sensible default values
+- Provide defaults for status tracking
+
+**Example:**
+```sql
+task_status VARCHAR(20) DEFAULT 'Not Started'
+task_percentage INT DEFAULT 0
+```
+
+## 6. Documentation
+
+### 6.1 Comments
+- Use comments to explain complex queries or table designs
+- Describe the purpose of tables and important columns
+
+**Example:**
+```sql
+-- Create table for employee task management system
+CREATE TABLE TASK ( ... );
+```
+
+## 7. Version Control
+
+### 7.1 SQL Scripts
+- Separate DDL (CREATE TABLE) from DML (INSERT)
+- Use incremental migration scripts
+- Include database version in comments
+
+## 8. Performance Considerations
+
+### 8.1 Indexing
+- Add indexes on frequently queried columns
+- Be mindful of over-indexing
+- Consider composite indexes for complex queries
+
+**Example:**
+```sql
+CREATE INDEX idx_emp_dept ON EMPLOYEE(dept_id);
+```
+
+## 9. Error Handling
+
+### 9.1 Constraint Design
+- Use appropriate `ON DELETE` and `ON UPDATE` strategies
+- Prevent orphaned records
+- Handle potential cascading effects
+
+## 10. Best Practices
+
+- Always use `NOT NULL` where a column must have a value
+- Prefer `UNSIGNED` for positive-only numeric types
+- Keep database schema clean and normalized
+- Regularly review and optimize database design
+# CSS Coding Guidelines
+
+## File Organization
+- Separate CSS files for different components/sections of the website
+- Keep related styles together in logical sections
+- Use comments to divide and describe sections clearly
+
+## Variable Management
+- Use CSS custom properties (`:root`) for consistent color schemes
+- Define color palette variables at the top of the document
+- Use descriptive variable names
+
+```css
+:root {
+    --dark-blue: #1687a7;
+    --light-blue: #e3f6f5;
+    --blue: #104655;
+}
+```
+
+## Naming Conventions
+- Use lowercase with hyphens for class and ID names
+- Be descriptive but concise
+- Follow a consistent naming pattern
+  - Examples: `main-container`, `sidebar-navigation`, `user-profile`
+
+## Selector Best Practices
+- Avoid overly specific selectors
+- Prefer class selectors over ID selectors
+- Use meaningful, semantic class names
+- Minimize nesting to improve performance
+
+## Responsive Design
+- Use media queries for different screen sizes
+- Define breakpoints consistently
+- Create mobile-first or desktop-first approach based on project needs
+
+```css
+@media only screen and (max-width: 800px) {
+    /* Tablet styles */
+}
+
+@media only screen and (max-width: 500px) {
+    /* Mobile styles */
+}
+```
+
+## Comments and Organization
+- Use clear, descriptive comments to separate sections
+- Comment complex or non-obvious style rules
+- Maintain a logical flow in your stylesheet
+
+```css
+/* ---- Header Section ---- */
+.navbar { ... }
+
+/* ---- Navigation Links ---- */
+.nav-links { ... }
+```
+
+## Color and Theming
+- Use variable-based color system
+- Maintain consistent color palette
+- Consider accessibility in color choices
+
+## Performance Considerations
+- Minimize use of expensive CSS properties
+- Avoid unnecessary specificity
+- Use shorthand properties when possible
+
+## Flexbox and Grid
+- Prefer modern layout techniques like Flexbox and Grid
+- Use consistent approach to layout across the project
+
+## Pseudo-classes and Interactions
+- Style `:hover`, `:focus`, and `:active` states
+- Provide visual feedback for user interactions
+
+```css
+.button:hover {
+    background-color: var(--dark-blue);
+    color: var(--light-blue);
+}
+```
+
+## Typography
+- Use consistent font families
+- Define font sizes using relative units (rem, em)
+- Maintain readability across different screen sizes
+
+## Best Practices Checklist
+- [ ] Use CSS variables for consistent theming
+- [ ] Separate concerns into different CSS files
+- [ ] Use meaningful class names
+- [ ] Implement responsive design
+- [ ] Add comments for complex styles
+- [ ] Optimize for performance
+- [ ] Ensure cross-browser compatibility
+
+## Example Project Structure
+```
+styles/
+│
+├── base.css          # Global styles and variables
+├── layout.css        # Overall page layout
+├── components/
+│   ├── navigation.css
+│   ├── buttons.css
+│   └── forms.css
+│
+└── responsive.css    # Media queries
+```
+# Java Coding Guidelines
+
+## General Principles
+1. **Consistency**: Maintain a uniform coding style throughout the project
+2. **Readability**: Write clear, understandable code
+3. **Performance**: Write efficient and optimized code
+4. **Security**: Implement robust error handling and input validation
+
+## Naming Conventions
+### Classes
+- Use PascalCase
+- Descriptive and meaningful names
+- Nouns that describe the class's purpose
+- Examples:
+  ```java
+  public class EmployeeManager
+  public class UserAuthentication
+  ```
+
+### Methods
+- Use camelCase
+- Verb or verb phrases describing the action
+- Start with a verb
+- Examples:
+  ```java
+  public void calculateSalary()
+  public boolean validateUserInput()
+  private String formatEmployeeName()
+  ```
+
+### Variables
+- Use camelCase
+- Short but descriptive names
+- Avoid single-letter variables except in loops
+- Examples:
+  ```java
+  int employeeCount;
+  String userEmail;
+  ```
+
+### Constants
+- Use UPPER_SNAKE_CASE
+- All uppercase with underscores
+- Examples:
+  ```java
+  public static final int MAX_EMPLOYEES = 100;
+  private static final String DATABASE_URL = "jdbc:mysql://localhost:3306/company";
+  ```
+
+## Code Structure and Organization
+### Package Naming
+- Use reverse domain name convention
+- All lowercase
+- Example:
+  ```java
+  com.companyname.projectname.modulename
+  ```
+
+### Class Design
+- Keep classes focused and with a single responsibility
+- Use interfaces and abstract classes effectively
+- Prefer composition over inheritance
+- Make classes and methods final when not intended for inheritance
+
+### Method Design
+- Methods should do one thing and do it well
+- Keep methods short (preferably under 20 lines)
+- Use meaningful parameter names
+- Return early to reduce nesting
+
+## Error Handling
+### Exception Handling
+- Use specific exceptions
+- Never catch `Exception` broadly
+- Always log exceptions
+- Use try-with-resources for automatic resource management
+
+```java
+try (Connection conn = DriverManager.getConnection(URL)) {
+    // Database operations
+} catch (SQLException e) {
+    logger.error("Database connection error", e);
+    throw new DatabaseException("Could not connect to database", e);
+}
+```
+
+## Input Validation
+- Validate all inputs
+- Use regular expressions for complex validations
+- Throw meaningful exceptions for invalid inputs
+
+```java
+public void registerUser(String email, String password) {
+    if (!isValidEmail(email)) {
+        throw new InvalidInputException("Invalid email format");
+    }
+    if (!isStrongPassword(password)) {
+        throw new InvalidInputException("Weak password");
+    }
+}
+```
+
+## Performance Best Practices
+- Use appropriate data structures
+- Minimize object creation
+- Use `StringBuilder` for string concatenation
+- Prefer `ArrayList` over `LinkedList` for most use cases
+- Use `final` for values that won't change
+
+## Annotations and Documentation
+### JavaDoc
+- Document public and protected methods
+- Describe parameters, return values, and exceptions
+- Keep documentation concise and clear
+
+```java
+/**
+ * Registers a new employee in the system.
+ * 
+ * @param employee The employee to register
+ * @return Employee ID of the registered employee
+ * @throws RegistrationException if registration fails
+ */
+public int registerEmployee(Employee employee) throws RegistrationException {
+    // Implementation
+}
+```
+
+## Security Considerations
+- Never store sensitive information in plain text
+- Use prepared statements for database queries
+- Implement proper authentication and authorization
+- Sanitize and validate all external inputs
+- Use `java.security` package for cryptographic operations
+
+## Logging
+- Use a logging framework like SLF4J or Log4j
+- Log errors, warnings, and important events
+- Never log sensitive information
+- Use appropriate log levels
+
+```java
+private static final Logger logger = LoggerFactory.getLogger(UserService.class);
+
+public void processUser(User user) {
+    try {
+        logger.info("Processing user: {}", user.getUsername());
+        // Process logic
+    } catch (Exception e) {
+        logger.error("Error processing user", e);
+    }
+}
+```
+
+## Version Control Best Practices
+- Use meaningful commit messages
+- Create feature branches
+- Use pull requests for code reviews
+- Keep commits small and focused
+
+## Recommended Tools
+- IDE: IntelliJ IDEA or Eclipse
+- Build Tool: Maven or Gradle
+- Static Code Analysis: SonarQube
+- Testing: JUnit, Mockito
+- Code Coverage: JaCoCo
+
+## Continuous Improvement
+- Regularly review and refactor code
+- Stay updated with Java best practices
+- Conduct code reviews
+- Encourage team knowledge sharing
