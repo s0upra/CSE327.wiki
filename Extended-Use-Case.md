@@ -148,5 +148,52 @@
 2. If a staff left his/her job then his/her id will be closed.
 
 
+# Title : Assign Task
+
+## Actor : Admin, Manager
+
+### Scenario:
+
+* The admin and the managers want to assign the tasks to the employee. So that on the basis of their task’s completion and task’s update, the evaluations of the task.
+* On the assigned task will be shown in the employee panel.
+
+### Precondition:
+* User must need to have a proper account.
+* The admin can only assign task to the employee using the function.
+* The employee will be able to see the assigned task which are assigned by the admin or manager.
+
+### Postcondition:
+* If all the criteria are fulfilled, then the function will work and will work dynamically.
+
+### Exception:
+* If there is no employee assigned in the web application the assigned task won’t work.
+* If there are no task assigned by the admin or the manager, then the assigned task function of the employee panel will not work, and it will remain empty.
+
+
+
+# Title : Notice
+
+## Actor : Admin, Manager, Employee
+
+### Scenario:
+* All the users of the web application will be notified if any kind of notice is given by any of the admins.
+* The notification part will be like a contact system in the whole web application.
+
+### Precondition:
+* User must have an account, and the account should be valid.
+* Only the admins can give the notification.
+* The employees can only get the notifications but for their contact part they can’t use the notice function.
+
+### Postcondition:
+* All the users of the website will notify if only one of the admins give a notice.
+
+### Exception:
+* If the admin is not notifying everyone present in the web application. Cause managers and Employees can not notify using the notice function.
+
+
+
+
+
+
 
 
