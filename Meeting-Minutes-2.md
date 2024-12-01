@@ -20,3 +20,9 @@ Studying and researching on functional and non-functional parts.
 
 Studying on both php and dJango. After that select Php .
 
+| Action | Allocated Team Members | DeadLine |
+|------------------|-----------------|-----------------|
+| Working on Functional and Non-Functional parts | SP | 3-Oct-2024 |
+| Study PhP and Django | RRA, SJ, SP | 6-Oct-2024 |
+
+
