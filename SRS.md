@@ -25,11 +25,11 @@ When a developer sees the SRS part then the developer can easily know about the 
 
 
 ## 1.5  Risk Definition 
-**Data Protection:** Preventing unauthorized access to sensitive data like project details and employee performance.
-**System Efficiency:** Ensuring smooth performance with multiple users working on the system simultaneously, without slowdowns.
-**Technical Risks:** We can face technical risk while implementing complex features and it may delay in time and increase costs. To overcome this, we must  go through assessments, code and collaborations.
-**Scope Creep:** It occurs if the owner of this company needs more features then it will take more effort and costs.
-**Resource Constraints: **We are creating this website after learning so many things and we are going to experiment all of those things. In that case, it could cause delays and lower quality. To handle this, we will keep open communication, use resources wisely, and have backup plans for shortages.
+* **Data Protection:** Preventing unauthorized access to sensitive data like project details and employee performance.
+* **System Efficiency:** Ensuring smooth performance with multiple users working on the system simultaneously, without slowdowns.
+* **Technical Risks:** We can face technical risk while implementing complex features and it may delay in time and increase costs. To overcome this, we must  go through assessments, code and collaborations.
+* **Scope Creep:** It occurs if the owner of this company needs more features then it will take more effort and costs.
+* **Resource Constraints:** We are creating this website after learning so many things and we are going to experiment all of those things. In that case, it could cause delays and lower quality. To handle this, we will keep open communication, use resources wisely, and have backup plans for shortages.
 
 
 
@@ -42,10 +42,11 @@ Our 'Efficiency Edge' website is based on an Employee management system which he
 ## 2.1  User classes and Characteristic 
 
 ### Admin :
-**Characteristics :** Admin has control of employees and managers management. It also has access to all platforms and functionalities.
-**Responsibilities :** Admin can assign tasks to managers and check what they have done.
-**Permissions :** Admin can create an account for managers and employees. S/he can update, delete managers' tasks. Admin can help and guide managers to complete their tasks.
-**Interaction : **Admin interacts with all areas of the system, ensuring smooth operation and effective management.
+* **Characteristics :** Admin has control of employees and managers management. It also has access to all platforms and functionalities.
+* **Responsibilities :** Admin can assign tasks to managers and check what they have done.
+* **Permissions :** Admin can create an account for managers and employees. S/he can update, delete managers' tasks. Admin can help and guide managers to complete their tasks.
+* **Interaction :** Admin interacts with all areas of the system, ensuring smooth operation and effective management.
+
 ### Manager :
 **Characteristics :** Managers are responsible to complete all the tasks which are instructed by Admin.
 **Responsibilities :** They can manage their own tasks and also assign tasks for the employees.
