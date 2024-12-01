@@ -18,3 +18,8 @@ We will update the coding standard and github wiki.
 
 Check all the parts in trello and github_wiki to see if it’s completed or not.
 
+| Actions | Allocated Team Members | Deadlines |
+|------------------|-----------------|-----------------|
+| Update Trello(Meeting Agenda, Meeting Minutes) | RRA, SP | 30-Nov-2024 |
+| Update GitHub Wiki(Meeting Agenda, Meeting Minutes, Extended Use Case) | RRA, SJ, SP | 30-Nov-2024 |
+
