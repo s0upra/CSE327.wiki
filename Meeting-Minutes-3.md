@@ -13,3 +13,7 @@ Complete user story with new decided function.
 # Actions:
 
 Complete user story.
+
+| Actions | Allocated Team Members | DeadLines |
+|------------------|-----------------|-----------------|
+| Completing User Story | RRA, SJ, SP | 10-Oct-2024 |
