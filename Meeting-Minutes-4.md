@@ -18,3 +18,9 @@ First create a demo model of login and check that it is working properly or not.
 
 Xampp needs to be installed in our devices and activated properly so that we can use it.
 
+| Actions | Allocated Team Members | DeadLines |
+|------------------|-----------------|-----------------|
+| Login Demo | SJ | 20-Oct-2024 |
+| Xampp Setup | RRA, SJ, SP | 4-Nov-2024 |
+
+
