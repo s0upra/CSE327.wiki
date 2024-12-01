@@ -22,4 +22,5 @@ Check all the parts in trello and github_wiki to see if it’s completed or not.
 |------------------|-----------------|-----------------|
 | Update Trello(Meeting Agenda, Meeting Minutes) | RRA, SP | 30-Nov-2024 |
 | Update GitHub Wiki(Meeting Agenda, Meeting Minutes, Extended Use Case) | RRA, SJ, SP | 30-Nov-2024 |
+| GitHub Wiki(Coding Standard) | SJ, SP | 1-Dec-2024 |
 
