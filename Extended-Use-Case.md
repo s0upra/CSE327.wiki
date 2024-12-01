@@ -22,6 +22,28 @@
 3. If the system is down, actors can’t register or log in. They need to wait for some time.
 4. Too many server requests are not controllable for the server.
 
+
+# Title : Logout
+
+## Actor : Admin, Manager, Employee
+
+### Scenario:
+1. After completing actors work, actors can click on logout button.
+2. After clicking logout button, actors will see index part in front of their screens.
+
+### Precondition:
+1. The system must be active.
+2. Actors must have internet access.
+
+### Postcondition:
+* Actors logout their id.
+
+### Exception:
+1. If the system is down, actors some time can’t logout properly.
+2. Too many server requests are not controllable for the server.
+
+
+
 # Title : Employee Evaluation
 
 ## Actor : Employee, Manager, Admin
